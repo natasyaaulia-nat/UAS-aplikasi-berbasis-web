@@ -74,19 +74,6 @@ const body = document.body;
 			}
 		});
 
-		document.querySelector("#photo-input").addEventListener("change", (event) => {
-			const [file] = event.target.files;
-			if (!file) return;
-			const reader = new FileReader();
-			reader.addEventListener("load", () => {
-				const image = document.createElement("img");
-				image.src = reader.result;
-				image.alt = "Foto profil Natasya Aulia";
-				document.querySelector("#portrait").replaceChildren(image);
-			});
-			reader.readAsDataURL(file);
-		});
-
 		document.querySelector("#contact-form").addEventListener("submit", (event) => {
 			event.preventDefault();
 			const formData = new FormData(event.currentTarget);

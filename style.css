@@ -82,9 +82,6 @@
 		.orbit::after { inset: 54px; border-style: dashed; opacity: .7; }
 		.portrait { position: relative; z-index: 1; width: 220px; aspect-ratio: 1; display: grid; place-items: center; overflow: hidden; border: 1px solid rgba(132, 179, 206, .75); border-radius: 50%; background: radial-gradient(circle at 35% 30%, #244451, #102633 64%); box-shadow: var(--shadow); }
 		.portrait img { width: 100%; height: 100%; object-fit: cover; }
-		.upload-label { position: absolute; z-index: 2; right: 9%; bottom: 11%; width: 44px; height: 44px; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 50%; background: var(--surface-raised); cursor: pointer; box-shadow: var(--shadow); }
-		.upload-label svg { width: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
-		#photo-input { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); }
 		.scroll-hint { display: flex; align-items: center; gap: 10px; margin-top: 43px; color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: .1em; }
 		.scroll-hint span { width: 38px; height: 1px; background: var(--coral); }
 		section.content-section { padding-block: 88px; border-top: 1px solid var(--line); }
